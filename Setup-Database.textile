@@ -21,7 +21,8 @@ adapter: sqlite3
 database: db/[CHANGE TO YOUR OWN NAME FOR SECURITY REASONS].sqlite3
 </code></pre>
 
-Now we need to change the permission and file ownership of the new database files to make then writable.*SSH Access required*
+*SSH Access required*
+Now we need to change the permission and file ownership of the new database files to make then writable.
 Changing the permissions of the DB folder.
 <pre><code>
 chmod 755 db
